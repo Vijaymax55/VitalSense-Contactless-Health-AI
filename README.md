@@ -1,5 +1,7 @@
 # Contactless Vital Predictor
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vijaymax55/VitalSense-Contactless-Health-AI/blob/main/legacy/sleep_cycle/sc_model_v2.ipynb)
+
 **Contactless prediction of heart rate, respiration and sleep stages from piezoelectric sensors placed below the mattress.**
 
 Built at BluSim Tech, Singapore, to replace ECG and BCG devices with non-invasive, non-contact monitoring for elderly care.
