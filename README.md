@@ -1,6 +1,8 @@
 # Contactless Vital Predictor
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vijaymax55/VitalSense-Contactless-Health-AI/blob/main/legacy/sleep_cycle/sc_model_v2.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Vijaymax55/VitalSense-Sleep-Stage-Prediction/blob/main/sleep_stage_demo.ipynb)
+
+*The Colab demo covers the sleep stage pipeline and uses synthetic test data.*
 
 **Contactless prediction of heart rate, respiration and sleep stages from piezoelectric sensors placed below the mattress.**
 
