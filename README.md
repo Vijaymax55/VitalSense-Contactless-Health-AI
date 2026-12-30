@@ -1,7 +1,16 @@
-# BluSim — Contactless Health Vital Prediction System
+# Contactless Vital Predictor
+
+**Contactless prediction of heart rate, respiration and sleep stages from piezoelectric sensors placed below the mattress.**
+
+Built at BluSim Tech, Singapore, to replace ECG and BCG devices with non-invasive, non-contact monitoring for elderly care.
+
+- Author: [Vijay Prakash](https://github.com/Vijaymax55), IIT Bombay '23, MIT MicroMasters
+- Topics: machine learning, signal processing, IoT, healthcare AI
+
+---
 
 > **Non-invasive, non-contact monitoring of heart rate, HRV, SpO₂, respiration,
-> sleep stages, and stress — using only a mattress sensor and a camera.**
+> sleep stages, and stress - using only a mattress sensor and a camera.**
 
 ---
 
@@ -32,7 +41,7 @@ Most health monitoring today requires contact: a finger clip, a chest strap, ele
 on the skin, or a wristband worn all night. This is inconvenient, uncomfortable, and
 often impractical for long-term or clinical monitoring at home.
 
-BluSim's vision is a **completely passive sleep lab** in every bedroom — a sensor under
+BluSim's vision is a **completely passive sleep lab** in every bedroom - a sensor under
 the mattress, no wearable required, providing the same insights as a hospital sleep study.
 
 ---
@@ -215,7 +224,7 @@ pytest tests/ -v
 ### 3. Train a Model
 
 ```bash
-# Uses synthetic data by default — swap in your real data in scripts/train.py
+# Uses synthetic data by default - swap in your real data in scripts/train.py
 python scripts/train.py
 
 # Override any hyperparameter (Hydra syntax)
@@ -377,14 +386,14 @@ Key design choices:
 
 - **Missing modality robustness**: if the camera is off, the model falls back to piezo-only using a learned `[MISSING]` token. Works in both directions.
 - **Aleatoric uncertainty**: the regression head outputs a predicted variance per vital, so you know how confident the model is in each number.
-- **Kendall multi-task weighting**: loss weights are learned automatically — no manual tuning of `λ₁, λ₂, λ₃`.
+- **Kendall multi-task weighting**: loss weights are learned automatically - no manual tuning of `λ₁, λ₂, λ₃`.
 - **Stochastic modality dropout** (p=0.15 during training): randomly masks a modality to force the model to work robustly without it.
 
 ---
 
 ## Configuration
 
-All hyperparameters live in `config/` — no hardcoded values anywhere in the code.
+All hyperparameters live in `config/` - no hardcoded values anywhere in the code.
 
 ```bash
 # Change window size
@@ -425,4 +434,4 @@ model.fusion.strategy=late
 
 ## License
 
-Private — BluSim internal project. Not for public distribution.
+Private - BluSim internal project. Not for public distribution.
